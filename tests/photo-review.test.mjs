@@ -100,6 +100,14 @@ test('video lifecycle supports private playback, resumable chunks and timestampe
   assert.equal((await request('video-init',{id,cookie:owner,data:{...meta,fingerprint:'b'.repeat(64)}})).status,409);
   assert.equal((await request('video-publish',{id,cookie:owner,data:{}})).status,200);
   assert.equal((await request('video',{id})).status,401);
+  const profile = await (await request('profile-create',{cookie:owner,data:{name:'Video client',passcode:'profile-pass',listed:false}})).json();
+  assert.equal((await request('profile-assign',{profile:profile.id,cookie:owner,data:{gallery:id,category:'other'}})).status,200);
+  assert.equal((await request('unlock',{id,data:{passcode:'wrong-pass'}})).status,401);
+  const profileViewer = cookie(await request('unlock',{id,data:{passcode:'profile-pass'}}));
+  assert.equal((await request('gallery',{id,cookie:profileViewer})).status,200);
+  await request('profile-update',{profile:profile.id,cookie:owner,data:{name:'Video client',passcode:'new-profile-pass',listed:false}});
+  assert.equal((await request('gallery',{id,cookie:profileViewer})).status,401);
+  assert.equal((await request('unlock',{id,data:{passcode:'profile-pass'}})).status,401);
   const viewer=cookie(await request('unlock',{id,data:{passcode:'test-client-pass'}}));
   const streamed=await handler(new Request(`https://filmstopcreate.com/.netlify/functions/photo-review?action=video&gallery=${id}`,{headers:{cookie:viewer,range:'bytes=4-7'}}));
   assert.equal(streamed.status,206);assert.equal(streamed.headers.get('Content-Range'),`bytes 4-7/${bytes.length}`);assert.equal(await streamed.text(),'ftyp');

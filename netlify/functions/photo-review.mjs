@@ -120,14 +120,17 @@ export function createHandler(storageFactory = getStore, ownerSecret = () => pro
       }
       const manifest = await store.get(`published/${id}`, { type: 'json' });
       if (manifest) gallery = { ...gallery, photos: manifest.photos || [], video: manifest.video, document: manifest.document, published: true };
+      const profile = await profileForGallery(store,id);
       if (action === 'unlock' && request.method === 'POST') {
         check(gallery.published, 'This gallery is not ready yet.', 404);
         const data = await body(request);
         check(typeof data.passcode === 'string' && data.passcode.length <= 128, 'Incorrect passcode.', 401);
+        if (gallery.kind === 'video' && profile && equal(passwordHash(data.passcode, profile.salt), profile.hash)) {
+          return new Response('{}', { headers: session(profileCookie(profile.id), profileSubject(profile), secret) });
+        }
         check(equal(passwordHash(data.passcode, gallery.salt), gallery.hash), 'Incorrect passcode.', 401);
         return new Response('{}', { headers: session(cookieName(id), id, secret) });
       }
-      const profile = await profileForGallery(store,id);
       const client = authenticated(request, cookieName(id), id, secret) || Boolean(profile && authenticated(request,profileCookie(profile.id),profileSubject(profile),secret));
       check(owner || (client && gallery.published), 'Enter the gallery passcode.', 401);
       const documentResponse = await documentAction({ action, request, url, id, gallery, owner, store, body, check, json, headers });
