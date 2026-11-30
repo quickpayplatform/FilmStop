@@ -18,13 +18,53 @@ async function list() {
     for (const project of projects.filter(p => (p.client || 'Other projects') === client)) {
       const row = text('button', '', 'project-row');
       const label = project.kind === 'document' ? 'Document' : project.kind === 'video' ? 'Video feedback' : 'Photo selection';
-      row.append(text('strong', project.title), text('span', `${label} · ${project.submitted ? (project.kind === 'document' ? 'Document completed' : 'Selections received') : project.published ? 'Published' : 'Draft'}`));
+      const title = text('strong', project.title);
+      row.append(title, text('span', `${label} · ${project.submitted ? (project.kind === 'document' ? 'Document completed' : 'Selections received') : project.published ? 'Published' : 'Draft'}`));
       row.onclick = () => open(project.id).catch(e => status(e.message));
-      folder.append(row);
+      const rename = text('button', 'Rename', 'secondary');
+      rename.setAttribute('aria-label', `Rename ${project.title}`);
+      rename.onclick = () => showRename(project, title, rename);
+      folder.append(row, rename);
     }
     $('projects').append(folder);
   }
 }
+function showRename(project, title, trigger) {
+  const dialog = $('rename-review');
+  const form = $('rename-form');
+  const input = form.elements.title;
+  const message = $('rename-status');
+  input.value = project.title;
+  message.textContent = '';
+  dialog.oncancel = event => {
+    if ($('cancel-rename').disabled) event.preventDefault();
+  };
+  form.onsubmit = async event => {
+    event.preventDefault();
+    const save = event.submitter;
+    const cancel = $('cancel-rename');
+    save.disabled = true;
+    cancel.disabled = true;
+    message.textContent = '';
+    try {
+      const result = await api('rename', project.id, { title: input.value });
+      project.title = result.title;
+      title.textContent = result.title;
+      trigger.setAttribute('aria-label', `Rename ${result.title}`);
+      dialog.close();
+      status('Review renamed.');
+    } catch (error) {
+      message.textContent = error.message;
+    } finally {
+      save.disabled = false;
+      cancel.disabled = false;
+    }
+  };
+  dialog.showModal();
+  input.select();
+}
+$('cancel-rename').onclick = () => $('rename-review').close();
+
 async function open(id) {
   gallery = await api('gallery', id);
   if (gallery.kind === 'document') { location.href = `/review/document.html?gallery=${id}`; return; }

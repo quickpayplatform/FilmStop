@@ -63,6 +63,16 @@ test('private gallery lifecycle enforces access, publication, limit and final su
   assert.ok(submissions.every(r=>r.status===200));
   const result=await (await request('gallery',{id,cookie:owner})).json();
   assert.deepEqual(result.selection.picks,[photo]);
+  assert.equal((await request('rename',{id,cookie:client,data:{title:'Client edit'}})).status,401);
+  assert.equal((await request('rename',{id,cookie:owner,data:{title:'   '}})).status,400);
+  const renamed = await request('rename',{id,cookie:owner,data:{title:'  Updated title  '}});
+  assert.equal(renamed.status,200);
+  assert.deepEqual(await renamed.json(),{title:'Updated title'});
+  const updated = await (await request('gallery',{id,cookie:client})).json();
+  assert.equal(updated.title,'Updated title');
+  assert.equal(updated.client,result.client);
+  assert.equal(updated.published,true);
+  assert.deepEqual(updated.selection,result.selection);
   assert.equal(result.photos[0].filename,'DSC001.JPG');
   const listed=await (await request('list',{cookie:owner})).json();
   assert.ok(listed[0].submitted);

@@ -109,6 +109,15 @@ export function createHandler(storageFactory = getStore, ownerSecret = () => pro
       check(idPattern.test(id || ''), 'Gallery not found.', 404);
       let gallery = await store.get(`gallery/${id}`, { type: 'json' });
       check(gallery, 'Gallery not found.', 404);
+      if (action === 'rename' && request.method === 'POST') {
+        check(owner, 'Sign in to continue.', 401);
+        const data = await body(request);
+        check(typeof data.title === 'string' && data.title.trim().length > 0 && data.title.length <= 150, 'Enter a project name.');
+        const title = data.title.trim();
+        const client = gallery.client || gallery.title.split('·')[0].trim();
+        await store.setJSON(`gallery/${id}`, { ...gallery, title, client });
+        return json({ title });
+      }
       const manifest = await store.get(`published/${id}`, { type: 'json' });
       if (manifest) gallery = { ...gallery, photos: manifest.photos || [], video: manifest.video, document: manifest.document, published: true };
       if (action === 'unlock' && request.method === 'POST') {
