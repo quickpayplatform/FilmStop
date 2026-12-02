@@ -1,5 +1,72 @@
 [
   {
+    "slug": "live-news-show-production-tips",
+    "title": "7 Tips for Filming a Live News Show: Lighting, Camera Switching and More",
+    "description": "Learn how to plan and film a live news show with coordinated lighting, camera coverage, switching, sound, graphics, and clear crew communication.",
+    "category": "Live video production",
+    "image": "/assets/blog/live-news-show-production-tips.jpg",
+    "imageAlt": "A live news presenter on set as a broadcast camera operator films under studio lights, with a production control surface in the foreground",
+    "date": "2026-12-02",
+    "displayDate": "December 2, 2026",
+    "cta": [
+      "Planning a live show or studio production?",
+      "Tell Film Stop about your format, schedule, location, and deliverables. We can help plan camera coverage and production workflow for a clear, polished program.",
+      "Plan your live production",
+      "/form"
+    ],
+    "secondary": [
+      "Explore the quote calculator",
+      "/quote"
+    ],
+    "sections": [
+      [
+        "The viewer sees the show; the crew coordinates the details",
+        "A live news program can look effortless on screen, but every camera angle, light, graphic, microphone, and cue has to work together. Think of the familiar studio format viewers associate with CNN: a presenter, a clear visual frame, graphics that support the story, and camera changes timed to the conversation. The same live-production fundamentals apply to a local interview show, a business broadcast, a community program, or a streamed panel. Here are seven ways to make the show easier to follow and easier to produce."
+      ],
+      [
+        "1. Build a rundown before you build the shot list",
+        "Map the program in order: opening, segments, interviews, transitions, breaks, and close. Add estimated durations, names, graphic needs, and any planned video playback. A simple rundown gives the host, director, camera operators, audio lead, and graphics operator the same plan. Mark flexible sections so the director can recover if a segment runs long."
+      ],
+      [
+        "2. Give each camera a distinct job",
+        "A typical three-camera layout might use one wide master to protect the whole set, one medium shot for the host, and one tighter angle for a guest or two-shot. In a two-camera setup, prioritize a reliable master and a complementary angle. Avoid framing every camera identically. Check eyelines, headroom, backgrounds, and whether the director can cut between shots without a distracting jump."
+      ],
+      [
+        "3. Light faces first and keep the set consistent",
+        "Start with soft, controlled light on the presenter and guests, then shape the background separately to add depth. Match exposure and color across camera positions so the image does not visibly shift during a live cut. Watch for glare on glasses, shiny desks, and bright monitor walls. Set practicals and screens to a level that looks good on camera without casting unwanted color onto faces."
+      ],
+      [
+        "4. Rehearse the camera switching rhythm",
+        "Create a basic switch plan: open on the wide, move to the host for the introduction, cut to the guest when they speak, and return to the wide for transitions. Use the live conversation as the guide rather than switching simply because another camera is available. If your cameras have tally indicators, make sure operators can see when they are live. Rehearse the transitions and agree on clear cues before recording or going live."
+      ],
+      [
+        "5. Treat audio as part of the picture",
+        "Use microphones suited to the format and keep each host and guest at a consistent distance from their mic. Monitor levels on headphones throughout the show, check for clothing rustle and room echo, and keep a backup recording when the setup allows. If the production uses IFB or in-ear direction, test it with the host before airtime and establish a simple cue vocabulary."
+      ],
+      [
+        "6. Coordinate graphics, playback, and on-screen information",
+        "Prepare lower thirds, names, titles, charts, and video clips before the show. Verify spelling, pronunciation, source files, and playback audio in advance. The director or producer should call graphics and clips with enough lead time for the operator to cue them. Keep text readable on phones and avoid covering faces or essential parts of the frame."
+      ],
+      [
+        "7. Set a clear communication and backup plan",
+        "Choose one person to call the show and keep crew communication concise. Confirm who gives the ready cue, who calls the cut, and what happens if a camera, microphone, stream, or playback file fails. Record a short full-system rehearsal, check sync and audio, and confirm the program feed is being captured. A simple fallback—such as holding on the wide camera while a problem is fixed—can keep a small production composed."
+      ],
+      [
+        "Make the live show feel clear and connected",
+        "Strong live production comes from preparation the audience never has to think about. Give cameras distinct roles, make lighting consistent, keep sound intelligible, and coordinate each cut with the story. CNN is mentioned here only as a familiar example of a news-show format; Film Stop is an independent production company and is not affiliated with CNN."
+      ]
+    ],
+    "search_terms": [
+      "how to film a live news show",
+      "live news production",
+      "multi camera live production",
+      "camera switching for live shows",
+      "studio lighting for news",
+      "live video production tips",
+      "broadcast camera setup"
+    ]
+  },
+  {
     "slug": "singer-video-production-tips",
     "title": "7 Tips for Filming a Singer: Music Video Production That Feels Real",
     "description": "Film a singer’s performance with clear story, strong vocal playback, thoughtful lighting, camera coverage, clean sync, and an edit that serves the song.",
