@@ -1,5 +1,101 @@
 [
   {
+    "slug": "army-navy-game-sports-filming-drone-rules",
+    "title": "Army-Navy Game Filming: 7 Sports Video Tips and Drone Rules",
+    "description": "Plan sports coverage with a clear shot list, venue approval, and safe drone planning. Learn what to arrange before filming at a stadium or military installation.",
+    "category": "Sports video production",
+    "image": "/assets/blog/army-navy-game-sports-filming-drone-rules.jpg",
+    "date": "2026-12-12",
+    "displayDate": "December 12, 2026",
+    "cta": [
+      "Planning sports or event coverage?",
+      "Tell us what you need to capture, where the footage will be used, and what access or delivery dates are involved. We can plan the coverage and production workflow with you.",
+      "Talk through the shoot",
+      "/form"
+    ],
+    "sections": [
+      [
+        "Start with the game, then plan the production",
+        "The 2026 Army-Navy Game is scheduled for December 12 at MetLife Stadium in East Rutherford, New Jersey. It is a major college football event at a civilian stadium, not a shoot on a military base. That distinction matters: filming rights at a sports venue and permission to work on a military installation are separate questions, and neither automatically clears a drone flight.",
+        "Whether you are covering football, basketball, or a community tournament, strong sports video comes from anticipating the action, respecting the venue, and knowing which approvals apply before the crew arrives."
+      ],
+      [
+        "1. Build a shot list around the story of the game",
+        "A highlight video needs more than the biggest play. Plan for a few establishing shots, warmups, action from safe approved positions, reactions, coach or player interviews when authorized, and the post-game moment that gives the piece an ending.",
+        "Decide what the viewer should feel or understand. A recruitment piece, sponsor recap, and short social highlight need different coverage, pacing, and interview questions."
+      ],
+      [
+        "2. Choose camera positions before kickoff",
+        "Make a simple map of the locations your credential allows. A long-lens camera on a stable support can follow play from one position, while a second operator can capture reactions and details from another approved area. Keep an unobstructed path for venue staff and emergency access.",
+        "For a cinema look, a URSA Mini Pro on a monopod or shoulder rig can give you controlled movement and lens choices. Bring only the support gear the approved position can safely accommodate, and plan a quick media-card and battery routine between periods."
+      ],
+      [
+        "3. Get written venue and media approval early",
+        "A ticket is not a filming credential. Before bringing a production camera, confirm the event’s media process, approved zones, permitted gear, and how footage may be used. Rules can differ between a personal keepsake, news coverage, promotional work, and a paid commercial project.",
+        "MetLife Stadium says news, promotional, and commercial filming on its property, including parking lots, requires express written consent from stadium management; it asks for at least 48 hours’ notice for filming requests. Its policy also prohibits drone filming on stadium property. Check the venue and event’s current rules rather than relying on a past credential or another stadium’s policy."
+      ],
+      [
+        "4. Keep the crew out of the play and public-safety zones",
+        "Stay within the areas listed on your credential, follow the event staff’s directions, and keep tripods, cases, cables, and camera operators out of aisles and team routes. Never step onto the field or cross a restricted boundary to chase a better angle.",
+        "Build your coverage from the position you have been approved to use. A safe, consistent angle is more valuable than a risky shot that disrupts players, spectators, or operations."
+      ],
+      [
+        "5. Treat the stadium drone restriction as a hard boundary",
+        "FAA rules restrict unmanned aircraft within three nautical miles of a stadium with at least 30,000 seats during NCAA Division I football games, at or below 3,000 feet above ground level. The restriction begins one hour before the scheduled event and continues until one hour after the event ends. MetLife Stadium lists football capacity at 82,500, so the Army-Navy Game is above that threshold. The FAA directs pilots to use its SEAMS event information and current NOTAMs when checking restrictions.",
+        "Do not assume that a Part 107 certificate, a ticket, a venue credential, or verbal approval makes a flight legal. MetLife separately prohibits drones on stadium property. Check current FAA information for the exact venue and time, and leave the aircraft packed if restrictions or approvals are not clear."
+      ],
+      [
+        "6. Treat filming on a military installation as a separate request",
+        "The Army-Navy Game is not being played on an Army or Navy installation. If a different production needs to film on military property, contact the specific installation’s public affairs or production office well ahead of the proposed shoot. Ask for its written process, site-access requirements, security review, escort rules, and any restrictions on locations, equipment, or recording.",
+        "The Army says filming at active Army and Department of Defense installations is governed by DoD Instruction 5410.16 and must not interfere with operational readiness or established safety standards. Its published guidance says productions seeking Army support, including active-installation filming, may need to submit a script and complete a production agreement. Requirements depend on the installation and type of support, so get instructions from the responsible office."
+      ],
+      [
+        "7. Get both site permission and FAA approval for any base drone plan",
+        "A base’s written permission to enter or film does not replace FAA airspace authorization. First confirm the installation will consider the flight and get its required written approval. Then identify the precise launch point, route, altitude, dates, and pilot; confirm the pilot and aircraft meet the applicable operating rules; and check controlled airspace, temporary restrictions, and NOTAMs.",
+        "For operations in controlled airspace, FAA authorization is required before flying; LAANC can process eligible requests. The FAA notes that LAANC provides airspace authorization only, so pilots must still comply with other restrictions. If the installation or FAA approvals are not in hand, make a ground-based shot plan instead."
+      ],
+      [
+        "A practical permission checklist",
+        "Before a sports shoot, confirm the event credential and venue consent, the locations and equipment the credential allows, the intended use of footage, current stadium and airspace restrictions, and a ground-based alternative. For military property, get the installation’s process in writing and start early enough for site and production review.",
+        "Sports coverage is strongest when the crew can focus on the action because access, safety, and permissions were settled beforehand."
+      ]
+    ],
+    "imageAlt": "A camera operator filming a college football game from the sideline with a professional cinema camera",
+    "search_terms": [
+      "Army-Navy Game filming",
+      "sports videography tips",
+      "filming a football game",
+      "drone rules at stadiums",
+      "filming on a military installation"
+    ],
+    "sources": [
+      [
+        "Army-Navy Game 2026 date and venue",
+        "https://armynavygame.com/football-faqs"
+      ],
+      [
+        "FAA stadium and sporting-event drone restrictions",
+        "https://www.faa.gov/faq/can-i-fly-model-aircraft-or-uas-over-stadium-or-sporting-events-hobby-or-recreation"
+      ],
+      [
+        "MetLife Stadium filming and drone policy",
+        "https://www.metlifestadium.com/host-your-event/contact-us/"
+      ],
+      [
+        "MetLife Stadium capacity",
+        "https://www.metlifestadium.com/stadium/about-metlife-stadium"
+      ],
+      [
+        "U.S. Army filming and installation guidance",
+        "https://www.army.mil/outreach/ocpa-west-faqs.html"
+      ],
+      [
+        "FAA LAANC airspace authorizations",
+        "https://www.faa.gov/uas/getting_started/laanc"
+      ]
+    ]
+  },
+  {
     "slug": "maryland-state-emergency-production-continuity",
     "title": "Maryland State of Emergency: 7 Continuity Lessons for Video Production Teams",
     "description": "A practical production continuity plan can protect footage, schedules, client approvals, and delivery when a cyber incident or digital service outage interrupts normal work.",
