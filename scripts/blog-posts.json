@@ -1,5 +1,81 @@
 [
   {
+    "slug": "maryland-state-emergency-production-continuity",
+    "title": "Maryland State of Emergency: 7 Continuity Lessons for Video Production Teams",
+    "description": "A practical production continuity plan can protect footage, schedules, client approvals, and delivery when a cyber incident or digital service outage interrupts normal work.",
+    "category": "Production planning",
+    "image": "/assets/blog/maryland-state-emergency-production-continuity.jpg",
+    "date": "2026-12-11",
+    "displayDate": "December 11, 2026",
+    "cta": [
+      "Keep your next production moving",
+      "Share your goals, schedule, and deliverables. Film Stop can help plan a shoot and post-production workflow with clear review and delivery steps.",
+      "Talk through your project",
+      "/form"
+    ],
+    "sections": [
+      [
+        "A production depends on more than the shoot day",
+        "On December 11, 2026, Maryland’s governor declared a state of emergency in response to AI-driven cybersecurity incidents, including one that temporarily took the state’s BEACON unemployment insurance system offline. That is a public-service disruption, not a claim that Maryland film productions are affected. It does underline a useful planning point: creative work now depends on digital tools for footage, schedules, approvals, and delivery.",
+        "A camera can keep rolling while a file transfer, shared folder, review portal, or account login is unavailable. These seven habits help a production team protect the work and communicate clearly if a service interruption affects its workflow."
+      ],
+      [
+        "1. Make verified backups part of the shoot plan",
+        "After a shoot, copy camera media to at least two separate drives and verify the copies before formatting cards. Keep one copy physically separate from the camera bag and the first drive. For longer projects, add a secure off-site or cloud copy when practical.",
+        "Write down who is responsible for the offload and how the team confirms that files open. A backup that has never been checked is only a guess."
+      ],
+      [
+        "2. Protect access to project accounts",
+        "Use unique passwords and multifactor authentication for email, cloud storage, client review portals, and production tools. Avoid shared logins when individual accounts are available, and remove access when a freelancer or vendor no longer needs it.",
+        "Keep recovery information with an authorized project lead. A secure, documented recovery path is more useful than a password known only to one person."
+      ],
+      [
+        "3. Keep a usable copy of the schedule and contact plan",
+        "Save the call sheet, key contacts, location details, and current schedule somewhere the producer can reach if a cloud service is down. A printed copy or an encrypted offline copy can help the team coordinate without relying on one platform.",
+        "Only include personal details that crew members need, and store them carefully. A continuity plan should keep people informed without exposing private information."
+      ],
+      [
+        "4. Agree on a backup way to reach the client",
+        "Choose a primary channel for review notes and a backup channel for urgent schedule updates. Tell the client which address or phone number to use if the review link is unavailable, and keep the current cut and notes organized so the conversation can resume cleanly.",
+        "Do not send sensitive footage or confidential materials through an unapproved channel just because it is convenient. Confirm a secure alternative with the client first."
+      ],
+      [
+        "5. Decide who can pause or change the plan",
+        "Name the person who can make a production hold, move a call time, or approve a revised delivery sequence. If a digital outage affects a critical task, the team should know who informs the client and who updates the schedule.",
+        "This is especially useful when a shoot has several departments, locations, or client approvers. One clear decision path prevents mixed messages."
+      ],
+      [
+        "6. Keep essential work from depending on one device",
+        "If a laptop, drive, phone, or account is the only place a critical file exists, that item has become a single point of failure. Keep working project files backed up, label drives clearly, and make sure another authorized team member knows where the current assets and latest edit live.",
+        "For sensitive projects, use encrypted storage and limit access to the people who need it. Make the backup plan fit the client’s security requirements and the size of the production."
+      ],
+      [
+        "7. Test the recovery steps before a deadline is at risk",
+        "Every so often, restore a sample project file from backup, confirm a second team member can access the schedule, and check that the client has the right contact information. A brief rehearsal can expose a missing password, stale link, or drive that no longer mounts.",
+        "Keep the plan short enough that the crew can use it under pressure. Note the owner for each step, the backup location, and the agreed client update process."
+      ],
+      [
+        "A simple continuity checklist for a video shoot",
+        "Before production, confirm two verified media copies, an off-site backup plan when needed, multifactor authentication on key accounts, an offline schedule and contact list, a primary and backup client contact method, and a named decision-maker for schedule changes.",
+        "A continuity plan will not prevent every disruption, and it does not replace a client’s security policies or official emergency guidance. It gives the production team a calm, practical way to protect creative work and keep people informed when normal tools are unavailable."
+      ]
+    ],
+    "imageAlt": "A video production workspace with a disconnected laptop, backup drives, a schedule, and a cinema camera",
+    "search_terms": [
+      "Maryland state of emergency",
+      "video production cybersecurity",
+      "production continuity plan",
+      "video footage backup",
+      "secure client video review"
+    ],
+    "sources": [
+      [
+        "Maryland Governor’s Office: state of emergency declaration",
+        "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+      ]
+    ]
+  },
+  {
     "slug": "animate-hit-and-run-scene-production-tips",
     "title": "How to Animate a Hit-and-Run Scene: 7 Tips for Clear, Responsible Storytelling",
     "description": "Plan an animated hit-and-run scene with readable storyboards, consistent screen direction, purposeful timing, layered sound, and a thoughtful focus on consequences.",
