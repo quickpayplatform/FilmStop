@@ -216,6 +216,8 @@ def render():
         (ORIGIN + "/", ""),
         (ORIGIN + "/portfolio", ""),
         (ORIGIN + "/business", ""),
+        (ORIGIN + "/corporate-video-production-baltimore/", ""),
+        (ORIGIN + "/baltimore-event-videography/", ""),
         (ORIGIN + "/blog/", max((post.get("dateModified", post["date"]) for post in POSTS), default="")),
     ] + [
         (ORIGIN + f"/blog/{post['slug']}/", post.get("dateModified", post["date"]))
