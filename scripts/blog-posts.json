@@ -1,5 +1,78 @@
 [
   {
+    "slug": "lending-film-equipment-to-filmmakers",
+    "title": "Lending Equipment to Fellow Filmmakers: 7 Things to Agree On",
+    "description": "A practical guide to lending camera, lighting, and sound gear to filmmakers, including equipment checkouts, insurance, damage, and returns.",
+    "category": "Filmmaking and equipment",
+    "image": "/assets/blog/lending-film-equipment-to-filmmakers.jpg",
+    "imageAlt": "Two filmmakers checking a cinema camera and accessories into a padded equipment case",
+    "date": "2026-12-14",
+    "displayDate": "December 14, 2026",
+    "cta": [
+      "Need a crew and equipment for your next shoot?",
+      "Film Stop can help plan your production and build an equipment package around the shots, schedule, and deliverables.",
+      "Talk through your project",
+      "/form"
+    ],
+    "sections": [
+      [
+        "Sharing gear starts with a conversation",
+        "Lending a camera or a lighting kit to another filmmaker can help a small production get off the ground. It can also put an expensive piece of equipment outside your hands for several days. A quick conversation before pickup can save both people a difficult conversation later.",
+        "Whether you are lending to a friend for free or charging a rental fee, agree on the details before the gear leaves. Here are seven things to work through."
+      ],
+      [
+        "1. Ask what the shoot actually needs",
+        "Find out what the borrower is filming, where the equipment will go, and who will operate it. A camera body alone may be of little use without the right media, batteries, lens mount, and monitor cables. Build a list that fits the job and make sure you can spare the gear for the full period."
+      ],
+      [
+        "2. Set the pickup and return times",
+        "Write down the pickup location, return date and time, and who is responsible for transport. Agree on how to request an extension before the deadline. If you need the kit for your own shoot the next morning, say so and leave time to inspect it."
+      ],
+      [
+        "3. Make an inventory together",
+        "List the camera body, lenses, batteries, chargers, cables, cases, and other accessories. Record serial numbers for valuable items and take clear photos of their condition. Power up the camera and check basic recording and audio functions together so both people know what was working at handoff."
+      ],
+      [
+        "4. Put responsibility in writing",
+        "A short written agreement can identify the owner and borrower, the equipment, the loan period, any fee or deposit, and what happens if an item is lost, stolen, or damaged. Discuss normal wear, repair assessment, and who can authorize repairs. If the gear is valuable or the loan is complex, have the terms reviewed by a qualified professional."
+      ],
+      [
+        "5. Check insurance before release",
+        "Ask whether the production has coverage for equipment rented or borrowed from others. Confirm with the broker what the policy covers, including replacement limits, deductibles, transit, and exclusions such as unattended vehicles. If you require a certificate of insurance, agree on the wording and verify it before pickup. Coverage depends on the actual policy."
+      ],
+      [
+        "6. Explain handling and storage",
+        "Show the borrower any settings, mounting points, or accessories that need special care. Pack the kit in its cases and agree on safe storage and transport. Make clear whether anyone else may use the gear, and ask the borrower to report a fault promptly instead of attempting a repair."
+      ],
+      [
+        "7. Inspect the return together",
+        "Compare the returned kit with the inventory and checkout photos. Check for missing parts and test the equipment again. If something is damaged, document it and agree on the next step for assessment or an insurance claim. Confirm the return in writing once the inspection is complete."
+      ],
+      [
+        "Keep the relationship clear",
+        "The best handoff gives both filmmakers a shared record of what went out, when it is due back, and who handles a problem. If you cannot spare a critical item or the terms are unclear, it is fine to decline the loan or suggest a rental house.",
+        "Planning a shoot with a small crew? Film Stop can help you work out the camera, lighting, and sound needs before production day."
+      ]
+    ],
+    "search_terms": [
+      "lending film equipment",
+      "camera equipment rental agreement",
+      "film gear checkout checklist",
+      "borrowed camera insurance",
+      "filmmaker equipment loans"
+    ],
+    "sources": [
+      [
+        "Rule Camera insurance requirements",
+        "https://www.rule.com/insurance-requirements/"
+      ],
+      [
+        "Camera Ambassador film equipment insurance guide",
+        "https://cameraambassador.com/blogs/ambassador-chronicles/film-equipment-insurance"
+      ]
+    ]
+  },
+  {
     "slug": "instagram-video-production-tips",
     "title": "How to Make Instagram Videos: 7 Production Tips",
     "description": "Plan, shoot, and edit Instagram videos with a clear hook, vertical framing, clean audio, strong pacing, and a useful call to action.",
