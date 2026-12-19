@@ -182,6 +182,15 @@ window.PORTFOLIO_DATA = [
     },
     {
         category: "Documentary",
+        title: "Linkind Mini Documentary Commercial",
+        thumbnail: "/assets/thumbnails/linkind-documentary-commercial.jpg",
+        link: "/assets/videos/linkind-documentary-commercial.mp4",
+        linkType: "video/mp4",
+        deferPlayback: true,
+        description: "<strong>Client:</strong> Linkind. <strong>Project:</strong> A documentary-style commercial made to share the Linkind community story.",
+    },
+    {
+        category: "Documentary",
         title: "Real Stories",
         thumbnail: "/assets/thumbnails/documentary-sample.jpg",
         link: "/assets/videos/documentary-sample.mp4",

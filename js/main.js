@@ -302,7 +302,10 @@ const PortfolioRender = {
         video.muted = true;
         video.loop = true;
         video.playsInline = true;
-        video.preload = "metadata";
+        video.preload = item.deferPlayback ? "none" : "metadata";
+        if (item.deferPlayback) {
+            article.dataset.noHoverPlayback = "true";
+        }
         video.poster = item.thumbnail;
 
         const sources = Array.isArray(item.sources) && item.sources.length
@@ -372,6 +375,7 @@ const VideoHover = {
 
         workItems.forEach((item) => {
             if (item.classList.contains('work-item--portrait')) return;
+            if (item.dataset.noHoverPlayback === 'true') return;
 
             const video = item.querySelector('video');
             if (!video) return;
