@@ -7,7 +7,6 @@ document.addEventListener('DOMContentLoaded', () => {
     Loader.init();
     Navigation.init();
     PortfolioRender.init();
-    Cursor.init();
     VideoHover.init();
     WorkFilter.init();
     VideoModal.init();
@@ -72,51 +71,6 @@ const Loader = {
 
         // Failsafe timeout so loader never traps users
         setTimeout(() => safeHide(), 2000);
-    }
-};
-
-/* ============================================
-   CUSTOM CURSOR
-   ============================================ */
-const Cursor = {
-    cursor: null,
-    follower: null,
-    
-    init() {
-        this.cursor = document.querySelector('.cursor');
-        this.follower = document.querySelector('.cursor-follower');
-        
-        if (!this.cursor || window.innerWidth <= 768) return;
-        
-        document.addEventListener('mousemove', this.move.bind(this));
-        
-        // Hover effects
-        const hoverElements = document.querySelectorAll('a, button, .work-item, .service-card');
-        hoverElements.forEach(el => {
-            el.addEventListener('mouseenter', () => this.hover(true));
-            el.addEventListener('mouseleave', () => this.hover(false));
-        });
-    },
-    
-    move(e) {
-        this.cursor.style.left = e.clientX + 'px';
-        this.cursor.style.top = e.clientY + 'px';
-        
-        // Follower with delay
-        setTimeout(() => {
-            this.follower.style.left = e.clientX + 'px';
-            this.follower.style.top = e.clientY + 'px';
-        }, 50);
-    },
-    
-    hover(isHovering) {
-        if (isHovering) {
-            this.cursor.classList.add('hover');
-            this.follower.classList.add('hover');
-        } else {
-            this.cursor.classList.remove('hover');
-            this.follower.classList.remove('hover');
-        }
     }
 };
 

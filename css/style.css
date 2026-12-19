@@ -68,13 +68,7 @@ body {
     color: var(--color-text);
     line-height: 1.6;
     overflow-x: hidden;
-    cursor: none;
-}
-
-@media (max-width: 768px) {
-    body {
-        cursor: auto;
-    }
+    cursor: auto;
 }
 
 a {
@@ -166,51 +160,6 @@ ul {
 @keyframes loading {
     0% { width: 0; }
     100% { width: 100%; }
-}
-
-/* ============================================
-   CUSTOM CURSOR
-   ============================================ */
-.cursor {
-    width: 8px;
-    height: 8px;
-    background: var(--color-accent);
-    border-radius: 50%;
-    position: fixed;
-    pointer-events: none;
-    z-index: 10000;
-    transform: translate(-50%, -50%);
-    transition: width 0.2s, height 0.2s, background 0.2s;
-}
-
-.cursor-follower {
-    width: 40px;
-    height: 40px;
-    border: 1px solid rgba(255, 77, 0, 0.5);
-    border-radius: 50%;
-    position: fixed;
-    pointer-events: none;
-    z-index: 9999;
-    transform: translate(-50%, -50%);
-    transition: transform 0.15s var(--ease-out);
-}
-
-.cursor.hover {
-    width: 20px;
-    height: 20px;
-    background: transparent;
-    border: 2px solid var(--color-accent);
-}
-
-.cursor-follower.hover {
-    transform: translate(-50%, -50%) scale(1.5);
-    border-color: var(--color-accent);
-}
-
-@media (max-width: 768px) {
-    .cursor, .cursor-follower {
-        display: none;
-    }
 }
 
 /* ============================================
